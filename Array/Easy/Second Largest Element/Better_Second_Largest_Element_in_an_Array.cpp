@@ -20,6 +20,5 @@ int main(){
               secondlargest=arr[i];
       }
   }
-  cout << "The Second Largest is:" << secondlargest;
-  return 0;
+  return secondlargest;
 }
