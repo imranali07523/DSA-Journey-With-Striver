@@ -14,6 +14,5 @@ int main(){
           largest=arr[i];
       }
   }
-  cout << "The largest is: << largest;
-  return 0;
+  return largest;
 }
