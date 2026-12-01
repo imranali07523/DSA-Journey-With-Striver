@@ -16,6 +16,5 @@ int main(){
           break;
       }
   }
-  cout << "The Second Largest is:" << secondlargest;
-  return 0;
+  return secondlargest;
 }
