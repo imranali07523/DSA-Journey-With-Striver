@@ -10,6 +10,5 @@ int main(){
   }
   sort(arr,arr+n);
   int largest=arr[n-1];
-  cout << largest;
-  return 0;
+  return largest;
 }
